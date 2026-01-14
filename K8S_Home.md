@@ -18,7 +18,7 @@ apply –-dry-run と同様に、アップグレードによって適用され�
 
 
 ### メモ書き
-> コンテナのイメージをビルド、テスト、検証するためにCIのパイプライン
-> eBPF
-> Docker Compose ファイルを Kubernetes オブジェクトに変換できる、 Kompose のような便利なコマンドも存在します。
+* コンテナのイメージをビルド、テスト、検証するためにCIのパイプライン<BR>
+* eBPF<BR>
+* Docker Compose ファイルを Kubernetes オブジェクトに変換できる、 Kompose のような便利なコマンドも存在します。<BR>
 
