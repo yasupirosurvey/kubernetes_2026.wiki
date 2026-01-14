@@ -1,1 +1,2 @@
-Welcome to the kubernetes_2026 wiki!
+# kubeadm upgrade コマンドを利用してクラスタをアップグレードする.
+https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/
