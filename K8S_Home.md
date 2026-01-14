@@ -1,3 +1,6 @@
+### kubeadmを使用したクラスターの作成
+https://kubernetes.io/ja/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/
+
 ### kubeadm upgrade コマンドを利用してクラスタをアップグレード
 https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/kubeadm-upgrade/
 
